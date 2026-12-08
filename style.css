@@ -1,0 +1,12 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #0A0F0A; color: #CFEFD6; font: 16px/1.75 "Hiragino Sans", "Hiragino Kaku Gothic ProN", system-ui, sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
+header { display: flex; align-items: center; gap: 16px; margin-bottom: 24px; }
+header img { width: 72px; height: 72px; border-radius: 16px; }
+h1 { font-size: 24px; margin: 0; color: #fff; }
+h2 { font-size: 18px; margin: 32px 0 8px; color: #33FF66; font-family: "SF Mono", Menlo, monospace; }
+p.lead { color: #9FB8A5; margin: 4px 0 0; font-size: 14px; }
+a { color: #33FF66; }
+code { font-family: "SF Mono", Menlo, monospace; background: #142014; padding: 1px 6px; border-radius: 4px; }
+ul { padding-left: 1.3em; }
+footer { margin-top: 48px; font-size: 13px; color: #7E9384; }
