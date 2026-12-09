@@ -1,12 +1,14 @@
+/* 配色: 案A「霧凪の観測所」（値の元は design/redesign/src/palettes.mjs、2026-12-09 変更） */
 * { box-sizing: border-box; }
-body { margin: 0; background: #0A0F0A; color: #CFEFD6; font: 16px/1.75 "Hiragino Sans", "Hiragino Kaku Gothic ProN", system-ui, sans-serif; }
+body { margin: 0; background: #0B1524; color: #C8DAEA; font: 16px/1.75 "Hiragino Sans", "Hiragino Kaku Gothic ProN", system-ui, sans-serif; }
 main { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
-header { display: flex; align-items: center; gap: 16px; margin-bottom: 24px; }
+header { display: flex; align-items: center; gap: 16px; margin-bottom: 24px; padding-bottom: 20px; border-bottom: 1px solid #1F3048; }
 header img { width: 72px; height: 72px; border-radius: 16px; }
-h1 { font-size: 24px; margin: 0; color: #fff; }
-h2 { font-size: 18px; margin: 32px 0 8px; color: #33FF66; font-family: "SF Mono", Menlo, monospace; }
-p.lead { color: #9FB8A5; margin: 4px 0 0; font-size: 14px; }
-a { color: #33FF66; }
-code { font-family: "SF Mono", Menlo, monospace; background: #142014; padding: 1px 6px; border-radius: 4px; }
+h1 { font-size: 24px; margin: 0; color: #E4E8EC; }
+h2 { font-size: 18px; margin: 32px 0 8px; color: #F2C46A; font-family: "SF Mono", Menlo, monospace; }
+p.lead { color: #8399B0; margin: 4px 0 0; font-size: 14px; }
+b { color: #E4E8EC; }
+a { color: #F2C46A; text-underline-offset: 3px; }
+code { font-family: "SF Mono", Menlo, monospace; background: #16243A; padding: 1px 6px; border-radius: 4px; }
 ul { padding-left: 1.3em; }
-footer { margin-top: 48px; font-size: 13px; color: #7E9384; }
+footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid #1F3048; font-size: 13px; color: #8399B0; }
